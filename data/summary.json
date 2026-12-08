@@ -1,0 +1,111 @@
+{
+ "checks": {
+  "site": {
+   "name": "Carte website",
+   "days": {
+    "2026-12-08": {
+     "up": 1,
+     "all": 1
+    }
+   },
+   "recent": [
+    {
+     "at": "2026-12-08T10:37:09.947Z",
+     "up": true,
+     "ms": 509,
+     "code": 200
+    }
+   ],
+   "down": null,
+   "up": true,
+   "ms": 509,
+   "checked": "2026-12-08T10:37:09.947Z"
+  },
+  "menus": {
+   "name": "Guest menus and ordering",
+   "days": {
+    "2026-12-08": {
+     "up": 1,
+     "all": 1
+    }
+   },
+   "recent": [
+    {
+     "at": "2026-12-08T10:37:09.947Z",
+     "up": true,
+     "ms": 1264,
+     "code": 200
+    }
+   ],
+   "down": null,
+   "up": true,
+   "ms": 1264,
+   "checked": "2026-12-08T10:37:09.947Z"
+  },
+  "staff": {
+   "name": "Kitchen and staff app",
+   "days": {
+    "2026-12-08": {
+     "up": 1,
+     "all": 1
+    }
+   },
+   "recent": [
+    {
+     "at": "2026-12-08T10:37:09.947Z",
+     "up": true,
+     "ms": 746,
+     "code": 200
+    }
+   ],
+   "down": null,
+   "up": true,
+   "ms": 746,
+   "checked": "2026-12-08T10:37:09.947Z"
+  },
+  "backend": {
+   "name": "Orders and menus backend",
+   "days": {
+    "2026-12-08": {
+     "up": 1,
+     "all": 1
+    }
+   },
+   "recent": [
+    {
+     "at": "2026-12-08T10:37:09.947Z",
+     "up": true,
+     "ms": 774,
+     "code": 200
+    }
+   ],
+   "down": null,
+   "up": true,
+   "ms": 774,
+   "checked": "2026-12-08T10:37:09.947Z"
+  },
+  "hooks": {
+   "name": "Payment and message hooks",
+   "days": {
+    "2026-12-08": {
+     "up": 1,
+     "all": 1
+    }
+   },
+   "recent": [
+    {
+     "at": "2026-12-08T10:37:09.947Z",
+     "up": true,
+     "ms": 643,
+     "code": 404
+    }
+   ],
+   "down": null,
+   "up": true,
+   "ms": 643,
+   "checked": "2026-12-08T10:37:09.947Z"
+  }
+ },
+ "incidents": [],
+ "updated": "2026-12-08T10:37:09.947Z"
+}
