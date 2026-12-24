@@ -68,8 +68,8 @@
      "all": 4
     },
     "2026-12-24": {
-     "up": 3,
-     "all": 3
+     "up": 4,
+     "all": 4
     }
    },
    "recent": [
@@ -384,12 +384,18 @@
      "up": true,
      "ms": 297,
      "code": 200
+    },
+    {
+     "at": "2026-12-24T20:40:18.091Z",
+     "up": true,
+     "ms": 535,
+     "code": 200
     }
    ],
    "down": null,
    "up": true,
-   "ms": 297,
-   "checked": "2026-12-24T15:13:55.495Z"
+   "ms": 535,
+   "checked": "2026-12-24T20:40:18.091Z"
   },
   "menus": {
    "name": "Guest menus and ordering",
@@ -459,8 +465,8 @@
      "all": 4
     },
     "2026-12-24": {
-     "up": 3,
-     "all": 3
+     "up": 4,
+     "all": 4
     }
    },
    "recent": [
@@ -775,12 +781,18 @@
      "up": true,
      "ms": 1088,
      "code": 200
+    },
+    {
+     "at": "2026-12-24T20:40:18.091Z",
+     "up": true,
+     "ms": 998,
+     "code": 200
     }
    ],
    "down": null,
    "up": true,
-   "ms": 1088,
-   "checked": "2026-12-24T15:13:55.495Z"
+   "ms": 998,
+   "checked": "2026-12-24T20:40:18.091Z"
   },
   "staff": {
    "name": "Kitchen and staff app",
@@ -850,8 +862,8 @@
      "all": 4
     },
     "2026-12-24": {
-     "up": 3,
-     "all": 3
+     "up": 4,
+     "all": 4
     }
    },
    "recent": [
@@ -1166,12 +1178,18 @@
      "up": true,
      "ms": 307,
      "code": 200
+    },
+    {
+     "at": "2026-12-24T20:40:18.091Z",
+     "up": true,
+     "ms": 578,
+     "code": 200
     }
    ],
    "down": null,
    "up": true,
-   "ms": 307,
-   "checked": "2026-12-24T15:13:55.495Z"
+   "ms": 578,
+   "checked": "2026-12-24T20:40:18.091Z"
   },
   "backend": {
    "name": "Orders and menus backend",
@@ -1241,8 +1259,8 @@
      "all": 4
     },
     "2026-12-24": {
-     "up": 3,
-     "all": 3
+     "up": 4,
+     "all": 4
     }
    },
    "recent": [
@@ -1557,12 +1575,18 @@
      "up": true,
      "ms": 297,
      "code": 200
+    },
+    {
+     "at": "2026-12-24T20:40:18.091Z",
+     "up": true,
+     "ms": 433,
+     "code": 200
     }
    ],
    "down": null,
    "up": true,
-   "ms": 297,
-   "checked": "2026-12-24T15:13:55.495Z"
+   "ms": 433,
+   "checked": "2026-12-24T20:40:18.091Z"
   },
   "hooks": {
    "name": "Payment and message hooks",
@@ -1632,8 +1656,8 @@
      "all": 4
     },
     "2026-12-24": {
-     "up": 3,
-     "all": 3
+     "up": 4,
+     "all": 4
     }
    },
    "recent": [
@@ -1948,14 +1972,20 @@
      "up": true,
      "ms": 372,
      "code": 404
+    },
+    {
+     "at": "2026-12-24T20:40:18.091Z",
+     "up": true,
+     "ms": 330,
+     "code": 404
     }
    ],
    "down": null,
    "up": true,
-   "ms": 372,
-   "checked": "2026-12-24T15:13:55.495Z"
+   "ms": 330,
+   "checked": "2026-12-24T20:40:18.091Z"
   }
  },
  "incidents": [],
- "updated": "2026-12-24T15:13:55.495Z"
+ "updated": "2026-12-24T20:40:18.091Z"
 }
