@@ -59,7 +59,7 @@
   <footer>Checked from outside Carte every five minutes. Something wrong that this page doesn't show? Email <a href="mailto:ron@brainy.ink">ron@brainy.ink</a>. · <a href="https://carte.brainy.ink">carte.brainy.ink</a></footer>
 </main>
 <script>
-const DATA = "https://raw.githubusercontent.com/brainyron/carte-status/main/data/summary.json";
+const DATA = "https://carte-status-464043098807.s3.eu-central-1.amazonaws.com/summary.json";
 const ORDER = ["menus", "backend", "staff", "hooks", "site"];
 const DAYS = 90;
 const ago = (iso) => { const m = Math.round((Date.now() - new Date(iso)) / 60000); return m < 1 ? "just now" : m < 60 ? `${m} min ago` : m < 1440 ? `${Math.round(m / 60)} h ago` : `${Math.round(m / 1440)} days ago`; };
